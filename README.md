@@ -13,7 +13,7 @@
   [![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)](https://vitejs.dev/)
   [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-  [Live Demo](#) • [Report Bug](https://github.com/AniketUbale/Bankpulse-ai/issues) • [Request Feature](https://github.com/AniketUbale/Bankpulse-ai/issues)
+  [[Live Demo](https://plusaidashboard.vercel.app/)] • [Report Bug](https://github.com/AniketUbale/Bankpulse-ai/issues) • [Request Feature](https://github.com/AniketUbale/Bankpulse-ai/issues)
 </div>
 
 ## 📖 Project Description
